@@ -227,3 +227,8 @@ _to_delete/
 # never commit credentials
 .github_token
 *credentials*
+
+# superseded results and archives
+**/results/old/
+**/results/old_*/
+*.tgz

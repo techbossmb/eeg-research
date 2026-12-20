@@ -1,0 +1,13 @@
+{
+ "rows": [
+  [
+   "zuna1.1",
+   1,
+   0,
+   "F8",
+   0.3510185021904453,
+   9
+  ]
+ ],
+ "note": "method, k, mask, channel, mean r over subjects, n subjects"
+}

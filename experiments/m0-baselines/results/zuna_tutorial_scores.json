@@ -1,0 +1,58 @@
+[
+ {
+  "file": "sample1.fif",
+  "drop": "C3",
+  "spline": 0.743731137240738,
+  "zuna_shipped": 0.2611578588736185,
+  "zuna_mri": 0.27734998603096606
+ },
+ {
+  "file": "sample2.fif",
+  "drop": "C3",
+  "spline": 0.7752617667810835,
+  "zuna_shipped": 0.2744129987314953,
+  "zuna_mri": 0.6010461506912524
+ },
+ {
+  "file": "sample3.fif",
+  "drop": "C3",
+  "spline": 0.6555409654713668,
+  "zuna_shipped": 0.22799146490319647,
+  "zuna_mri": 0.20159075069521376
+ },
+ {
+  "file": "sample4.fif",
+  "drop": "C3",
+  "spline": 0.7817920567614397,
+  "zuna_shipped": 0.18696835027588915,
+  "zuna_mri": 0.11565284688774793
+ },
+ {
+  "file": "sample1.fif",
+  "drop": "C4",
+  "spline": 0.7559610093639187,
+  "zuna_shipped": 0.2963234493309377,
+  "zuna_mri": 0.308826996215331
+ },
+ {
+  "file": "sample2.fif",
+  "drop": "C4",
+  "spline": 0.8558890713376972,
+  "zuna_shipped": 0.6611301827089454,
+  "zuna_mri": 0.5783973864800509
+ },
+ {
+  "file": "sample3.fif",
+  "drop": "C4",
+  "spline": 0.775490300506221,
+  "zuna_shipped": 0.1577506011390824,
+  "zuna_mri": 0.21709829713078665
+ },
+ {
+  "file": "sample4.fif",
+  "drop": "C4",
+  "spline": 0.6772723600175306,
+  "zuna_shipped": 0.3194859688663257,
+  "zuna_mri": 0.27778867694934883
+ }
+]

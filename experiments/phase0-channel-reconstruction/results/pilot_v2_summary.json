@@ -1,0 +1,88 @@
+{
+ "by_k": {
+  "nearest": {
+   "1": 0.753,
+   "6": 0.752,
+   "16": 0.713
+  },
+  "spline": {
+   "1": 0.87,
+   "6": 0.863,
+   "16": 0.809
+  },
+  "ridge_spatial": {
+   "1": 0.931,
+   "6": 0.905,
+   "16": 0.87
+  },
+  "ridge_spatiotemporal": {
+   "1": 0.937,
+   "6": 0.915,
+   "16": 0.886
+  },
+  "anyorder_linear_oneshot": {
+   "1": 0.9,
+   "6": 0.886,
+   "16": 0.821
+  },
+  "anyorder_linear_autoregressive": {
+   "1": 0.9,
+   "6": 0.889,
+   "16": 0.834
+  },
+  "anyorder_mlp_oneshot": {
+   "1": 0.918,
+   "6": 0.9,
+   "16": 0.863
+  },
+  "anyorder_mlp_autoregressive": {
+   "1": 0.918,
+   "6": 0.9,
+   "16": 0.864
+  }
+ },
+ "by_distance": {
+  "nearest": [
+   NaN,
+   0.773,
+   0.676,
+   0.343
+  ],
+  "spline": [
+   NaN,
+   0.858,
+   0.795,
+   0.551
+  ],
+  "ridge_spatial": [
+   NaN,
+   0.901,
+   0.862,
+   0.756
+  ],
+  "anyorder_mlp_oneshot": [
+   NaN,
+   0.894,
+   0.852,
+   0.762
+  ]
+ },
+ "forecast": {
+  "8ms": {
+   "ridge": 0.806,
+   "persistence": 0.781
+  },
+  "100ms": {
+   "ridge": 0.31,
+   "persistence": 0.245
+  },
+  "250ms": {
+   "ridge": 0.24,
+   "persistence": -0.084
+  },
+  "500ms": {
+   "ridge": 0.196,
+   "persistence": -0.129
+  }
+ }
+}
